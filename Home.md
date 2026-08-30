@@ -11,6 +11,6 @@ This wiki documents the public integration API for third-party mods.
 
 ## 版本范围 Version Requirements
 
-本文档对应 Act Like It 2 `v0.1.6` 与 Slay the Spire 2 Beta `0.111.0`. 
+本文档对应 Act Like It 2 `v0.1.7+` 与 Slay the Spire 2 Beta `0.111.0`. 
 
-These pages cover Act Like It 2 `v0.1.6` and Slay the Spire 2 Beta `0.111.0`.
+These pages cover Act Like It 2 `v0.1.7+` and Slay the Spire 2 Beta `0.111.0`.
